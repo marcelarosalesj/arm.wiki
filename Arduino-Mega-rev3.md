@@ -4,4 +4,11 @@ https://pandaelectronicsbd.com/wp-content/uploads/2017/05/Arduino-Mega-2560-Pino
 ATmega2560 pin mapping  
 https://www.arduino.cc/en/Hacking/PinMapping2560  
 
-Reading a potentiometer: 
+Reading a potentiometer:  
+https://www.arduino.cc/en/tutorial/potentiometer  
+https://www.arduino.cc/en/Tutorial/AnalogReadSerial  
+
+Servos:  
+https://www.arduino.cc/en/Tutorial/Sweep  
+https://www.arduino.cc/en/Tutorial/Knob  
+
