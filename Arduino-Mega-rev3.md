@@ -12,3 +12,6 @@ Servos:
 https://www.arduino.cc/en/Tutorial/Sweep  
 https://www.arduino.cc/en/Tutorial/Knob  
 
+video potentiometers moving arm  
+https://www.youtube.com/watch?v=gPu47Z3j4UM
+
